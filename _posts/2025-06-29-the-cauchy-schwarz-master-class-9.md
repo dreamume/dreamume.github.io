@@ -26,7 +26,7 @@ category:   maths
 
 对所有非负数 $ a_ {k}, b_ {k}, k = 1, 2, \\ldots, n $，有边界
 
-$ \\sum^{n}_ {k=1}a_ {k}b_ {k} \\le \\left( \\sum^{n}_ {k=1}a^{p}_ {k}\\right)^{\\frac{1}{p} \\left( \\sum^{n}_ {k=1}b^{q}_ {k}\\right)^{\\frac{1}{q} $
+$ \\sum^{n}_ {k=1}a_ {k}b_ {k} \\le \\left( \\sum^{n}_ {k=1}a^{p}_ {k}\\right)^{\\frac{1}{p}} \\left( \\sum^{n}_ {k=1}b^{q}_ {k}\\right)^{\\frac{1}{q}} $
 
 其中 p > 1 且 q > 1 且满足关系
 
